@@ -1,0 +1,26 @@
+# Composer
+/vendor/
+composer.lock
+
+# PHPUnit
+/.phpunit.cache
+/coverage/
+
+# Test artifacts
+/tests/fixtures/test_output.json
+/tests/fixtures/malformed_flights.csv
+/tests/fixtures/empty_delay_flights.csv
+/tests/fixtures/no_delay_flights.csv
+/tests/fixtures/all_delay_flights.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

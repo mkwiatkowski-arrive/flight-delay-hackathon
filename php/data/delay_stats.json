@@ -1,0 +1,2942 @@
+{
+    "1_John F. Kennedy International": {
+        "day_of_week": 1,
+        "airport": "John F. Kennedy International",
+        "total": 876,
+        "delayed": 236
+    },
+    "1_Chicago Midway International": {
+        "day_of_week": 1,
+        "airport": "Chicago Midway International",
+        "total": 768,
+        "delayed": 164
+    },
+    "6_Ronald Reagan Washington National": {
+        "day_of_week": 6,
+        "airport": "Ronald Reagan Washington National",
+        "total": 415,
+        "delayed": 64
+    },
+    "1_Cleveland-Hopkins International": {
+        "day_of_week": 1,
+        "airport": "Cleveland-Hopkins International",
+        "total": 380,
+        "delayed": 81
+    },
+    "4_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 4,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2276,
+        "delayed": 496
+    },
+    "7_San Francisco International": {
+        "day_of_week": 7,
+        "airport": "San Francisco International",
+        "total": 1178,
+        "delayed": 392
+    },
+    "7_William P Hobby": {
+        "day_of_week": 7,
+        "airport": "William P Hobby",
+        "total": 392,
+        "delayed": 91
+    },
+    "7_Richmond International": {
+        "day_of_week": 7,
+        "airport": "Richmond International",
+        "total": 163,
+        "delayed": 37
+    },
+    "2_Dallas\/Fort Worth International": {
+        "day_of_week": 2,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1480,
+        "delayed": 293
+    },
+    "7_Los Angeles International": {
+        "day_of_week": 7,
+        "airport": "Los Angeles International",
+        "total": 1669,
+        "delayed": 396
+    },
+    "7_San Diego International": {
+        "day_of_week": 7,
+        "airport": "San Diego International",
+        "total": 581,
+        "delayed": 137
+    },
+    "7_Dallas\/Fort Worth International": {
+        "day_of_week": 7,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1442,
+        "delayed": 231
+    },
+    "7_Louisville International-Standiford Field": {
+        "day_of_week": 7,
+        "airport": "Louisville International-Standiford Field",
+        "total": 148,
+        "delayed": 41
+    },
+    "3_Minneapolis-St Paul International": {
+        "day_of_week": 3,
+        "airport": "Minneapolis-St Paul International",
+        "total": 906,
+        "delayed": 163
+    },
+    "7_Seattle\/Tacoma International": {
+        "day_of_week": 7,
+        "airport": "Seattle\/Tacoma International",
+        "total": 853,
+        "delayed": 133
+    },
+    "7_Kahului Airport": {
+        "day_of_week": 7,
+        "airport": "Kahului Airport",
+        "total": 171,
+        "delayed": 21
+    },
+    "4_LaGuardia": {
+        "day_of_week": 4,
+        "airport": "LaGuardia",
+        "total": 940,
+        "delayed": 352
+    },
+    "5_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 5,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2173,
+        "delayed": 422
+    },
+    "6_Tampa International": {
+        "day_of_week": 6,
+        "airport": "Tampa International",
+        "total": 483,
+        "delayed": 75
+    },
+    "2_Portland International": {
+        "day_of_week": 2,
+        "airport": "Portland International",
+        "total": 435,
+        "delayed": 67
+    },
+    "1_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 1,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 769,
+        "delayed": 160
+    },
+    "2_Chicago O'Hare International": {
+        "day_of_week": 2,
+        "airport": "Chicago O'Hare International",
+        "total": 1974,
+        "delayed": 475
+    },
+    "5_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 5,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 773,
+        "delayed": 177
+    },
+    "5_Miami International": {
+        "day_of_week": 5,
+        "airport": "Miami International",
+        "total": 634,
+        "delayed": 128
+    },
+    "6_Minneapolis-St Paul International": {
+        "day_of_week": 6,
+        "airport": "Minneapolis-St Paul International",
+        "total": 710,
+        "delayed": 81
+    },
+    "3_Ontario International": {
+        "day_of_week": 3,
+        "airport": "Ontario International",
+        "total": 184,
+        "delayed": 43
+    },
+    "6_San Antonio International": {
+        "day_of_week": 6,
+        "airport": "San Antonio International",
+        "total": 282,
+        "delayed": 64
+    },
+    "5_Logan International": {
+        "day_of_week": 5,
+        "airport": "Logan International",
+        "total": 997,
+        "delayed": 253
+    },
+    "4_Eppley Airfield": {
+        "day_of_week": 4,
+        "airport": "Eppley Airfield",
+        "total": 193,
+        "delayed": 55
+    },
+    "2_John Wayne Airport-Orange County": {
+        "day_of_week": 2,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 324,
+        "delayed": 52
+    },
+    "4_Portland International": {
+        "day_of_week": 4,
+        "airport": "Portland International",
+        "total": 479,
+        "delayed": 104
+    },
+    "6_Indianapolis International": {
+        "day_of_week": 6,
+        "airport": "Indianapolis International",
+        "total": 202,
+        "delayed": 45
+    },
+    "4_Kansas City International": {
+        "day_of_week": 4,
+        "airport": "Kansas City International",
+        "total": 461,
+        "delayed": 143
+    },
+    "1_Long Beach Airport": {
+        "day_of_week": 1,
+        "airport": "Long Beach Airport",
+        "total": 115,
+        "delayed": 14
+    },
+    "2_Los Angeles International": {
+        "day_of_week": 2,
+        "airport": "Los Angeles International",
+        "total": 1650,
+        "delayed": 284
+    },
+    "7_Nashville International": {
+        "day_of_week": 7,
+        "airport": "Nashville International",
+        "total": 475,
+        "delayed": 89
+    },
+    "1_Los Angeles International": {
+        "day_of_week": 1,
+        "airport": "Los Angeles International",
+        "total": 1877,
+        "delayed": 426
+    },
+    "7_Honolulu International": {
+        "day_of_week": 7,
+        "airport": "Honolulu International",
+        "total": 223,
+        "delayed": 35
+    },
+    "7_Buffalo Niagara International": {
+        "day_of_week": 7,
+        "airport": "Buffalo Niagara International",
+        "total": 187,
+        "delayed": 33
+    },
+    "7_General Mitchell International": {
+        "day_of_week": 7,
+        "airport": "General Mitchell International",
+        "total": 317,
+        "delayed": 61
+    },
+    "1_Norman Y. Mineta San Jose International": {
+        "day_of_week": 1,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 386,
+        "delayed": 87
+    },
+    "7_John F. Kennedy International": {
+        "day_of_week": 7,
+        "airport": "John F. Kennedy International",
+        "total": 828,
+        "delayed": 186
+    },
+    "5_Will Rogers World": {
+        "day_of_week": 5,
+        "airport": "Will Rogers World",
+        "total": 219,
+        "delayed": 67
+    },
+    "6_Orlando International": {
+        "day_of_week": 6,
+        "airport": "Orlando International",
+        "total": 834,
+        "delayed": 131
+    },
+    "6_Nashville International": {
+        "day_of_week": 6,
+        "airport": "Nashville International",
+        "total": 385,
+        "delayed": 58
+    },
+    "6_Austin - Bergstrom International": {
+        "day_of_week": 6,
+        "airport": "Austin - Bergstrom International",
+        "total": 299,
+        "delayed": 64
+    },
+    "4_Jacksonville International": {
+        "day_of_week": 4,
+        "airport": "Jacksonville International",
+        "total": 207,
+        "delayed": 57
+    },
+    "6_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 6,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 588,
+        "delayed": 91
+    },
+    "1_Denver International": {
+        "day_of_week": 1,
+        "airport": "Denver International",
+        "total": 1483,
+        "delayed": 364
+    },
+    "1_Chicago O'Hare International": {
+        "day_of_week": 1,
+        "airport": "Chicago O'Hare International",
+        "total": 1982,
+        "delayed": 493
+    },
+    "4_Raleigh-Durham International": {
+        "day_of_week": 4,
+        "airport": "Raleigh-Durham International",
+        "total": 413,
+        "delayed": 112
+    },
+    "1_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 1,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2243,
+        "delayed": 474
+    },
+    "1_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 1,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 486,
+        "delayed": 116
+    },
+    "6_San Francisco International": {
+        "day_of_week": 6,
+        "airport": "San Francisco International",
+        "total": 1025,
+        "delayed": 246
+    },
+    "6_Charlotte Douglas International": {
+        "day_of_week": 6,
+        "airport": "Charlotte Douglas International",
+        "total": 927,
+        "delayed": 155
+    },
+    "3_Newark Liberty International": {
+        "day_of_week": 3,
+        "airport": "Newark Liberty International",
+        "total": 967,
+        "delayed": 281
+    },
+    "3_Charlotte Douglas International": {
+        "day_of_week": 3,
+        "airport": "Charlotte Douglas International",
+        "total": 1191,
+        "delayed": 209
+    },
+    "1_LaGuardia": {
+        "day_of_week": 1,
+        "airport": "LaGuardia",
+        "total": 856,
+        "delayed": 280
+    },
+    "3_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 3,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 504,
+        "delayed": 109
+    },
+    "1_McCarran International": {
+        "day_of_week": 1,
+        "airport": "McCarran International",
+        "total": 1154,
+        "delayed": 234
+    },
+    "2_Pittsburgh International": {
+        "day_of_week": 2,
+        "airport": "Pittsburgh International",
+        "total": 307,
+        "delayed": 75
+    },
+    "5_Portland International": {
+        "day_of_week": 5,
+        "airport": "Portland International",
+        "total": 436,
+        "delayed": 96
+    },
+    "7_Phoenix Sky Harbor International": {
+        "day_of_week": 7,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1328,
+        "delayed": 215
+    },
+    "1_San Francisco International": {
+        "day_of_week": 1,
+        "airport": "San Francisco International",
+        "total": 1224,
+        "delayed": 398
+    },
+    "7_Memphis International": {
+        "day_of_week": 7,
+        "airport": "Memphis International",
+        "total": 271,
+        "delayed": 46
+    },
+    "4_Tucson International": {
+        "day_of_week": 4,
+        "airport": "Tucson International",
+        "total": 171,
+        "delayed": 48
+    },
+    "4_Metropolitan Oakland International": {
+        "day_of_week": 4,
+        "airport": "Metropolitan Oakland International",
+        "total": 371,
+        "delayed": 110
+    },
+    "1_Kansas City International": {
+        "day_of_week": 1,
+        "airport": "Kansas City International",
+        "total": 496,
+        "delayed": 111
+    },
+    "5_Salt Lake City International": {
+        "day_of_week": 5,
+        "airport": "Salt Lake City International",
+        "total": 707,
+        "delayed": 109
+    },
+    "7_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 7,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 499,
+        "delayed": 99
+    },
+    "7_Chicago Midway International": {
+        "day_of_week": 7,
+        "airport": "Chicago Midway International",
+        "total": 656,
+        "delayed": 120
+    },
+    "6_Newark Liberty International": {
+        "day_of_week": 6,
+        "airport": "Newark Liberty International",
+        "total": 702,
+        "delayed": 115
+    },
+    "1_Dallas Love Field": {
+        "day_of_week": 1,
+        "airport": "Dallas Love Field",
+        "total": 299,
+        "delayed": 59
+    },
+    "4_Chicago Midway International": {
+        "day_of_week": 4,
+        "airport": "Chicago Midway International",
+        "total": 741,
+        "delayed": 214
+    },
+    "5_Metropolitan Oakland International": {
+        "day_of_week": 5,
+        "airport": "Metropolitan Oakland International",
+        "total": 366,
+        "delayed": 86
+    },
+    "4_Lambert-St. Louis International": {
+        "day_of_week": 4,
+        "airport": "Lambert-St. Louis International",
+        "total": 512,
+        "delayed": 131
+    },
+    "6_Los Angeles International": {
+        "day_of_week": 6,
+        "airport": "Los Angeles International",
+        "total": 1438,
+        "delayed": 243
+    },
+    "3_Phoenix Sky Harbor International": {
+        "day_of_week": 3,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1354,
+        "delayed": 254
+    },
+    "4_Chicago O'Hare International": {
+        "day_of_week": 4,
+        "airport": "Chicago O'Hare International",
+        "total": 1868,
+        "delayed": 612
+    },
+    "2_Detroit Metro Wayne County": {
+        "day_of_week": 2,
+        "airport": "Detroit Metro Wayne County",
+        "total": 947,
+        "delayed": 166
+    },
+    "3_Dallas\/Fort Worth International": {
+        "day_of_week": 3,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1618,
+        "delayed": 321
+    },
+    "7_George Bush Intercontinental\/Houston": {
+        "day_of_week": 7,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1027,
+        "delayed": 184
+    },
+    "4_Charlotte Douglas International": {
+        "day_of_week": 4,
+        "airport": "Charlotte Douglas International",
+        "total": 1160,
+        "delayed": 280
+    },
+    "4_Norman Y. Mineta San Jose International": {
+        "day_of_week": 4,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 372,
+        "delayed": 81
+    },
+    "2_Indianapolis International": {
+        "day_of_week": 2,
+        "airport": "Indianapolis International",
+        "total": 270,
+        "delayed": 40
+    },
+    "5_Los Angeles International": {
+        "day_of_week": 5,
+        "airport": "Los Angeles International",
+        "total": 1835,
+        "delayed": 408
+    },
+    "2_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 2,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 799,
+        "delayed": 142
+    },
+    "5_Washington Dulles International": {
+        "day_of_week": 5,
+        "airport": "Washington Dulles International",
+        "total": 559,
+        "delayed": 155
+    },
+    "4_Dallas\/Fort Worth International": {
+        "day_of_week": 4,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1544,
+        "delayed": 387
+    },
+    "4_John Wayne Airport-Orange County": {
+        "day_of_week": 4,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 339,
+        "delayed": 67
+    },
+    "4_San Diego International": {
+        "day_of_week": 4,
+        "airport": "San Diego International",
+        "total": 676,
+        "delayed": 173
+    },
+    "6_Seattle\/Tacoma International": {
+        "day_of_week": 6,
+        "airport": "Seattle\/Tacoma International",
+        "total": 768,
+        "delayed": 109
+    },
+    "5_Phoenix Sky Harbor International": {
+        "day_of_week": 5,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1323,
+        "delayed": 270
+    },
+    "5_Chicago Midway International": {
+        "day_of_week": 5,
+        "airport": "Chicago Midway International",
+        "total": 736,
+        "delayed": 178
+    },
+    "6_San Diego International": {
+        "day_of_week": 6,
+        "airport": "San Diego International",
+        "total": 546,
+        "delayed": 73
+    },
+    "1_Phoenix Sky Harbor International": {
+        "day_of_week": 1,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1333,
+        "delayed": 245
+    },
+    "3_Norman Y. Mineta San Jose International": {
+        "day_of_week": 3,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 392,
+        "delayed": 53
+    },
+    "4_Denver International": {
+        "day_of_week": 4,
+        "airport": "Denver International",
+        "total": 1566,
+        "delayed": 412
+    },
+    "2_Seattle\/Tacoma International": {
+        "day_of_week": 2,
+        "airport": "Seattle\/Tacoma International",
+        "total": 820,
+        "delayed": 118
+    },
+    "7_Denver International": {
+        "day_of_week": 7,
+        "airport": "Denver International",
+        "total": 1363,
+        "delayed": 284
+    },
+    "3_John Wayne Airport-Orange County": {
+        "day_of_week": 3,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 380,
+        "delayed": 68
+    },
+    "1_Luis Munoz Marin International": {
+        "day_of_week": 1,
+        "airport": "Luis Munoz Marin International",
+        "total": 196,
+        "delayed": 46
+    },
+    "6_General Mitchell International": {
+        "day_of_week": 6,
+        "airport": "General Mitchell International",
+        "total": 214,
+        "delayed": 30
+    },
+    "5_Southwest Florida International": {
+        "day_of_week": 5,
+        "airport": "Southwest Florida International",
+        "total": 192,
+        "delayed": 40
+    },
+    "6_Kansas City International": {
+        "day_of_week": 6,
+        "airport": "Kansas City International",
+        "total": 309,
+        "delayed": 58
+    },
+    "3_Washington Dulles International": {
+        "day_of_week": 3,
+        "airport": "Washington Dulles International",
+        "total": 559,
+        "delayed": 133
+    },
+    "5_William P Hobby": {
+        "day_of_week": 5,
+        "airport": "William P Hobby",
+        "total": 428,
+        "delayed": 106
+    },
+    "3_LaGuardia": {
+        "day_of_week": 3,
+        "airport": "LaGuardia",
+        "total": 939,
+        "delayed": 260
+    },
+    "4_Orlando International": {
+        "day_of_week": 4,
+        "airport": "Orlando International",
+        "total": 854,
+        "delayed": 193
+    },
+    "4_Philadelphia International": {
+        "day_of_week": 4,
+        "airport": "Philadelphia International",
+        "total": 689,
+        "delayed": 237
+    },
+    "7_Chicago O'Hare International": {
+        "day_of_week": 7,
+        "airport": "Chicago O'Hare International",
+        "total": 1779,
+        "delayed": 327
+    },
+    "7_Bob Hope": {
+        "day_of_week": 7,
+        "airport": "Bob Hope",
+        "total": 197,
+        "delayed": 38
+    },
+    "3_Kansas City International": {
+        "day_of_week": 3,
+        "airport": "Kansas City International",
+        "total": 464,
+        "delayed": 105
+    },
+    "2_McCarran International": {
+        "day_of_week": 2,
+        "airport": "McCarran International",
+        "total": 1104,
+        "delayed": 174
+    },
+    "5_Kansas City International": {
+        "day_of_week": 5,
+        "airport": "Kansas City International",
+        "total": 433,
+        "delayed": 107
+    },
+    "3_Tampa International": {
+        "day_of_week": 3,
+        "airport": "Tampa International",
+        "total": 545,
+        "delayed": 124
+    },
+    "2_Phoenix Sky Harbor International": {
+        "day_of_week": 2,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1294,
+        "delayed": 220
+    },
+    "3_Bob Hope": {
+        "day_of_week": 3,
+        "airport": "Bob Hope",
+        "total": 226,
+        "delayed": 31
+    },
+    "5_LaGuardia": {
+        "day_of_week": 5,
+        "airport": "LaGuardia",
+        "total": 878,
+        "delayed": 296
+    },
+    "7_Detroit Metro Wayne County": {
+        "day_of_week": 7,
+        "airport": "Detroit Metro Wayne County",
+        "total": 894,
+        "delayed": 130
+    },
+    "4_San Francisco International": {
+        "day_of_week": 4,
+        "airport": "San Francisco International",
+        "total": 1217,
+        "delayed": 383
+    },
+    "2_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 2,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2192,
+        "delayed": 308
+    },
+    "6_LaGuardia": {
+        "day_of_week": 6,
+        "airport": "LaGuardia",
+        "total": 555,
+        "delayed": 109
+    },
+    "7_Cleveland-Hopkins International": {
+        "day_of_week": 7,
+        "airport": "Cleveland-Hopkins International",
+        "total": 336,
+        "delayed": 62
+    },
+    "1_Salt Lake City International": {
+        "day_of_week": 1,
+        "airport": "Salt Lake City International",
+        "total": 765,
+        "delayed": 118
+    },
+    "3_Cleveland-Hopkins International": {
+        "day_of_week": 3,
+        "airport": "Cleveland-Hopkins International",
+        "total": 371,
+        "delayed": 86
+    },
+    "3_Portland International": {
+        "day_of_week": 3,
+        "airport": "Portland International",
+        "total": 449,
+        "delayed": 90
+    },
+    "6_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 6,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 496,
+        "delayed": 111
+    },
+    "4_John F. Kennedy International": {
+        "day_of_week": 4,
+        "airport": "John F. Kennedy International",
+        "total": 891,
+        "delayed": 310
+    },
+    "4_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 4,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 757,
+        "delayed": 195
+    },
+    "5_Lambert-St. Louis International": {
+        "day_of_week": 5,
+        "airport": "Lambert-St. Louis International",
+        "total": 469,
+        "delayed": 119
+    },
+    "5_Tampa International": {
+        "day_of_week": 5,
+        "airport": "Tampa International",
+        "total": 476,
+        "delayed": 119
+    },
+    "1_Charlotte Douglas International": {
+        "day_of_week": 1,
+        "airport": "Charlotte Douglas International",
+        "total": 1170,
+        "delayed": 227
+    },
+    "7_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 7,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2143,
+        "delayed": 474
+    },
+    "4_Albuquerque International Sunport": {
+        "day_of_week": 4,
+        "airport": "Albuquerque International Sunport",
+        "total": 262,
+        "delayed": 67
+    },
+    "3_Chicago O'Hare International": {
+        "day_of_week": 3,
+        "airport": "Chicago O'Hare International",
+        "total": 1937,
+        "delayed": 552
+    },
+    "6_Phoenix Sky Harbor International": {
+        "day_of_week": 6,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1136,
+        "delayed": 149
+    },
+    "2_Ontario International": {
+        "day_of_week": 2,
+        "airport": "Ontario International",
+        "total": 191,
+        "delayed": 29
+    },
+    "6_Albuquerque International Sunport": {
+        "day_of_week": 6,
+        "airport": "Albuquerque International Sunport",
+        "total": 219,
+        "delayed": 50
+    },
+    "4_Louis Armstrong New Orleans International": {
+        "day_of_week": 4,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 355,
+        "delayed": 83
+    },
+    "1_Raleigh-Durham International": {
+        "day_of_week": 1,
+        "airport": "Raleigh-Durham International",
+        "total": 431,
+        "delayed": 88
+    },
+    "3_Denver International": {
+        "day_of_week": 3,
+        "airport": "Denver International",
+        "total": 1484,
+        "delayed": 387
+    },
+    "3_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 3,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 378,
+        "delayed": 79
+    },
+    "4_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 4,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 369,
+        "delayed": 79
+    },
+    "6_McCarran International": {
+        "day_of_week": 6,
+        "airport": "McCarran International",
+        "total": 1030,
+        "delayed": 162
+    },
+    "6_Ontario International": {
+        "day_of_week": 6,
+        "airport": "Ontario International",
+        "total": 135,
+        "delayed": 24
+    },
+    "4_Tampa International": {
+        "day_of_week": 4,
+        "airport": "Tampa International",
+        "total": 509,
+        "delayed": 130
+    },
+    "7_Indianapolis International": {
+        "day_of_week": 7,
+        "airport": "Indianapolis International",
+        "total": 259,
+        "delayed": 55
+    },
+    "4_Pittsburgh International": {
+        "day_of_week": 4,
+        "airport": "Pittsburgh International",
+        "total": 340,
+        "delayed": 91
+    },
+    "5_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 5,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 472,
+        "delayed": 133
+    },
+    "1_Nashville International": {
+        "day_of_week": 1,
+        "airport": "Nashville International",
+        "total": 533,
+        "delayed": 119
+    },
+    "1_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 1,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 401,
+        "delayed": 79
+    },
+    "2_Chicago Midway International": {
+        "day_of_week": 2,
+        "airport": "Chicago Midway International",
+        "total": 761,
+        "delayed": 132
+    },
+    "1_Detroit Metro Wayne County": {
+        "day_of_week": 1,
+        "airport": "Detroit Metro Wayne County",
+        "total": 982,
+        "delayed": 198
+    },
+    "7_Reno\/Tahoe International": {
+        "day_of_week": 7,
+        "airport": "Reno\/Tahoe International",
+        "total": 151,
+        "delayed": 36
+    },
+    "6_Chicago O'Hare International": {
+        "day_of_week": 6,
+        "airport": "Chicago O'Hare International",
+        "total": 1433,
+        "delayed": 273
+    },
+    "5_Seattle\/Tacoma International": {
+        "day_of_week": 5,
+        "airport": "Seattle\/Tacoma International",
+        "total": 874,
+        "delayed": 152
+    },
+    "7_Miami International": {
+        "day_of_week": 7,
+        "airport": "Miami International",
+        "total": 605,
+        "delayed": 99
+    },
+    "5_George Bush Intercontinental\/Houston": {
+        "day_of_week": 5,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1056,
+        "delayed": 257
+    },
+    "2_Raleigh-Durham International": {
+        "day_of_week": 2,
+        "airport": "Raleigh-Durham International",
+        "total": 426,
+        "delayed": 77
+    },
+    "7_Logan International": {
+        "day_of_week": 7,
+        "airport": "Logan International",
+        "total": 937,
+        "delayed": 184
+    },
+    "2_San Diego International": {
+        "day_of_week": 2,
+        "airport": "San Diego International",
+        "total": 704,
+        "delayed": 127
+    },
+    "2_George Bush Intercontinental\/Houston": {
+        "day_of_week": 2,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1041,
+        "delayed": 167
+    },
+    "1_Dallas\/Fort Worth International": {
+        "day_of_week": 1,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1582,
+        "delayed": 302
+    },
+    "7_Louis Armstrong New Orleans International": {
+        "day_of_week": 7,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 330,
+        "delayed": 54
+    },
+    "1_Miami International": {
+        "day_of_week": 1,
+        "airport": "Miami International",
+        "total": 592,
+        "delayed": 111
+    },
+    "2_Will Rogers World": {
+        "day_of_week": 2,
+        "airport": "Will Rogers World",
+        "total": 209,
+        "delayed": 40
+    },
+    "1_Newark Liberty International": {
+        "day_of_week": 1,
+        "airport": "Newark Liberty International",
+        "total": 971,
+        "delayed": 297
+    },
+    "2_John F. Kennedy International": {
+        "day_of_week": 2,
+        "airport": "John F. Kennedy International",
+        "total": 829,
+        "delayed": 202
+    },
+    "1_Austin - Bergstrom International": {
+        "day_of_week": 1,
+        "airport": "Austin - Bergstrom International",
+        "total": 392,
+        "delayed": 91
+    },
+    "3_Salt Lake City International": {
+        "day_of_week": 3,
+        "airport": "Salt Lake City International",
+        "total": 720,
+        "delayed": 114
+    },
+    "2_San Francisco International": {
+        "day_of_week": 2,
+        "airport": "San Francisco International",
+        "total": 1225,
+        "delayed": 342
+    },
+    "4_Seattle\/Tacoma International": {
+        "day_of_week": 4,
+        "airport": "Seattle\/Tacoma International",
+        "total": 879,
+        "delayed": 158
+    },
+    "3_Orlando International": {
+        "day_of_week": 3,
+        "airport": "Orlando International",
+        "total": 879,
+        "delayed": 177
+    },
+    "5_Jacksonville International": {
+        "day_of_week": 5,
+        "airport": "Jacksonville International",
+        "total": 219,
+        "delayed": 61
+    },
+    "1_San Diego International": {
+        "day_of_week": 1,
+        "airport": "San Diego International",
+        "total": 664,
+        "delayed": 120
+    },
+    "4_Miami International": {
+        "day_of_week": 4,
+        "airport": "Miami International",
+        "total": 621,
+        "delayed": 146
+    },
+    "3_Buffalo Niagara International": {
+        "day_of_week": 3,
+        "airport": "Buffalo Niagara International",
+        "total": 239,
+        "delayed": 50
+    },
+    "4_Bob Hope": {
+        "day_of_week": 4,
+        "airport": "Bob Hope",
+        "total": 224,
+        "delayed": 45
+    },
+    "1_Orlando International": {
+        "day_of_week": 1,
+        "airport": "Orlando International",
+        "total": 877,
+        "delayed": 188
+    },
+    "3_Reno\/Tahoe International": {
+        "day_of_week": 3,
+        "airport": "Reno\/Tahoe International",
+        "total": 147,
+        "delayed": 33
+    },
+    "5_General Mitchell International": {
+        "day_of_week": 5,
+        "airport": "General Mitchell International",
+        "total": 293,
+        "delayed": 62
+    },
+    "4_Ronald Reagan Washington National": {
+        "day_of_week": 4,
+        "airport": "Ronald Reagan Washington National",
+        "total": 662,
+        "delayed": 170
+    },
+    "5_Port Columbus International": {
+        "day_of_week": 5,
+        "airport": "Port Columbus International",
+        "total": 263,
+        "delayed": 77
+    },
+    "4_Bradley International": {
+        "day_of_week": 4,
+        "airport": "Bradley International",
+        "total": 218,
+        "delayed": 63
+    },
+    "6_John F. Kennedy International": {
+        "day_of_week": 6,
+        "airport": "John F. Kennedy International",
+        "total": 802,
+        "delayed": 170
+    },
+    "2_Minneapolis-St Paul International": {
+        "day_of_week": 2,
+        "airport": "Minneapolis-St Paul International",
+        "total": 891,
+        "delayed": 143
+    },
+    "3_San Francisco International": {
+        "day_of_week": 3,
+        "airport": "San Francisco International",
+        "total": 1243,
+        "delayed": 345
+    },
+    "4_Will Rogers World": {
+        "day_of_week": 4,
+        "airport": "Will Rogers World",
+        "total": 208,
+        "delayed": 63
+    },
+    "5_Chicago O'Hare International": {
+        "day_of_week": 5,
+        "airport": "Chicago O'Hare International",
+        "total": 1957,
+        "delayed": 582
+    },
+    "6_Bob Hope": {
+        "day_of_week": 6,
+        "airport": "Bob Hope",
+        "total": 176,
+        "delayed": 19
+    },
+    "5_Nashville International": {
+        "day_of_week": 5,
+        "airport": "Nashville International",
+        "total": 484,
+        "delayed": 129
+    },
+    "7_Theodore Francis Green State": {
+        "day_of_week": 7,
+        "airport": "Theodore Francis Green State",
+        "total": 142,
+        "delayed": 24
+    },
+    "7_Tampa International": {
+        "day_of_week": 7,
+        "airport": "Tampa International",
+        "total": 511,
+        "delayed": 105
+    },
+    "4_Southwest Florida International": {
+        "day_of_week": 4,
+        "airport": "Southwest Florida International",
+        "total": 182,
+        "delayed": 46
+    },
+    "7_Metropolitan Oakland International": {
+        "day_of_week": 7,
+        "airport": "Metropolitan Oakland International",
+        "total": 307,
+        "delayed": 75
+    },
+    "3_McCarran International": {
+        "day_of_week": 3,
+        "airport": "McCarran International",
+        "total": 1114,
+        "delayed": 212
+    },
+    "4_Buffalo Niagara International": {
+        "day_of_week": 4,
+        "airport": "Buffalo Niagara International",
+        "total": 243,
+        "delayed": 78
+    },
+    "2_Cleveland-Hopkins International": {
+        "day_of_week": 2,
+        "airport": "Cleveland-Hopkins International",
+        "total": 373,
+        "delayed": 74
+    },
+    "4_Austin - Bergstrom International": {
+        "day_of_week": 4,
+        "airport": "Austin - Bergstrom International",
+        "total": 420,
+        "delayed": 137
+    },
+    "6_Memphis International": {
+        "day_of_week": 6,
+        "airport": "Memphis International",
+        "total": 106,
+        "delayed": 9
+    },
+    "1_Logan International": {
+        "day_of_week": 1,
+        "airport": "Logan International",
+        "total": 1056,
+        "delayed": 249
+    },
+    "4_McCarran International": {
+        "day_of_week": 4,
+        "airport": "McCarran International",
+        "total": 1154,
+        "delayed": 270
+    },
+    "5_Albuquerque International Sunport": {
+        "day_of_week": 5,
+        "airport": "Albuquerque International Sunport",
+        "total": 272,
+        "delayed": 71
+    },
+    "2_Reno\/Tahoe International": {
+        "day_of_week": 2,
+        "airport": "Reno\/Tahoe International",
+        "total": 138,
+        "delayed": 18
+    },
+    "2_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 2,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 388,
+        "delayed": 67
+    },
+    "2_Bob Hope": {
+        "day_of_week": 2,
+        "airport": "Bob Hope",
+        "total": 215,
+        "delayed": 36
+    },
+    "2_LaGuardia": {
+        "day_of_week": 2,
+        "airport": "LaGuardia",
+        "total": 917,
+        "delayed": 225
+    },
+    "2_Orlando International": {
+        "day_of_week": 2,
+        "airport": "Orlando International",
+        "total": 853,
+        "delayed": 141
+    },
+    "6_Bradley International": {
+        "day_of_week": 6,
+        "airport": "Bradley International",
+        "total": 168,
+        "delayed": 35
+    },
+    "1_John Wayne Airport-Orange County": {
+        "day_of_week": 1,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 385,
+        "delayed": 61
+    },
+    "7_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 7,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 680,
+        "delayed": 118
+    },
+    "1_Jacksonville International": {
+        "day_of_week": 1,
+        "airport": "Jacksonville International",
+        "total": 208,
+        "delayed": 49
+    },
+    "1_Indianapolis International": {
+        "day_of_week": 1,
+        "airport": "Indianapolis International",
+        "total": 284,
+        "delayed": 67
+    },
+    "4_San Antonio International": {
+        "day_of_week": 4,
+        "airport": "San Antonio International",
+        "total": 368,
+        "delayed": 107
+    },
+    "3_Detroit Metro Wayne County": {
+        "day_of_week": 3,
+        "airport": "Detroit Metro Wayne County",
+        "total": 951,
+        "delayed": 185
+    },
+    "5_San Diego International": {
+        "day_of_week": 5,
+        "airport": "San Diego International",
+        "total": 680,
+        "delayed": 166
+    },
+    "5_McCarran International": {
+        "day_of_week": 5,
+        "airport": "McCarran International",
+        "total": 1127,
+        "delayed": 271
+    },
+    "3_Louisville International-Standiford Field": {
+        "day_of_week": 3,
+        "airport": "Louisville International-Standiford Field",
+        "total": 158,
+        "delayed": 45
+    },
+    "6_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 6,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 1757,
+        "delayed": 277
+    },
+    "1_William P Hobby": {
+        "day_of_week": 1,
+        "airport": "William P Hobby",
+        "total": 455,
+        "delayed": 79
+    },
+    "3_Will Rogers World": {
+        "day_of_week": 3,
+        "airport": "Will Rogers World",
+        "total": 198,
+        "delayed": 62
+    },
+    "7_Minneapolis-St Paul International": {
+        "day_of_week": 7,
+        "airport": "Minneapolis-St Paul International",
+        "total": 846,
+        "delayed": 125
+    },
+    "4_General Mitchell International": {
+        "day_of_week": 4,
+        "airport": "General Mitchell International",
+        "total": 299,
+        "delayed": 72
+    },
+    "6_Louis Armstrong New Orleans International": {
+        "day_of_week": 6,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 339,
+        "delayed": 46
+    },
+    "6_Philadelphia International": {
+        "day_of_week": 6,
+        "airport": "Philadelphia International",
+        "total": 535,
+        "delayed": 92
+    },
+    "2_Newark Liberty International": {
+        "day_of_week": 2,
+        "airport": "Newark Liberty International",
+        "total": 999,
+        "delayed": 270
+    },
+    "4_Detroit Metro Wayne County": {
+        "day_of_week": 4,
+        "airport": "Detroit Metro Wayne County",
+        "total": 938,
+        "delayed": 229
+    },
+    "1_Minneapolis-St Paul International": {
+        "day_of_week": 1,
+        "airport": "Minneapolis-St Paul International",
+        "total": 905,
+        "delayed": 161
+    },
+    "1_Albuquerque International Sunport": {
+        "day_of_week": 1,
+        "airport": "Albuquerque International Sunport",
+        "total": 302,
+        "delayed": 77
+    },
+    "2_Port Columbus International": {
+        "day_of_week": 2,
+        "airport": "Port Columbus International",
+        "total": 249,
+        "delayed": 55
+    },
+    "5_Raleigh-Durham International": {
+        "day_of_week": 5,
+        "airport": "Raleigh-Durham International",
+        "total": 423,
+        "delayed": 105
+    },
+    "5_San Antonio International": {
+        "day_of_week": 5,
+        "airport": "San Antonio International",
+        "total": 311,
+        "delayed": 84
+    },
+    "3_Chicago Midway International": {
+        "day_of_week": 3,
+        "airport": "Chicago Midway International",
+        "total": 736,
+        "delayed": 188
+    },
+    "5_Sacramento International": {
+        "day_of_week": 5,
+        "airport": "Sacramento International",
+        "total": 400,
+        "delayed": 74
+    },
+    "7_LaGuardia": {
+        "day_of_week": 7,
+        "airport": "LaGuardia",
+        "total": 774,
+        "delayed": 167
+    },
+    "4_Minneapolis-St Paul International": {
+        "day_of_week": 4,
+        "airport": "Minneapolis-St Paul International",
+        "total": 943,
+        "delayed": 204
+    },
+    "5_Dallas\/Fort Worth International": {
+        "day_of_week": 5,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1581,
+        "delayed": 354
+    },
+    "3_Seattle\/Tacoma International": {
+        "day_of_week": 3,
+        "airport": "Seattle\/Tacoma International",
+        "total": 888,
+        "delayed": 126
+    },
+    "2_Metropolitan Oakland International": {
+        "day_of_week": 2,
+        "airport": "Metropolitan Oakland International",
+        "total": 373,
+        "delayed": 68
+    },
+    "2_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 2,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 507,
+        "delayed": 98
+    },
+    "3_Baltimore\/Washington International Thurgood Marshall": {
+        "day_of_week": 3,
+        "airport": "Baltimore\/Washington International Thurgood Marshall",
+        "total": 819,
+        "delayed": 161
+    },
+    "3_Richmond International": {
+        "day_of_week": 3,
+        "airport": "Richmond International",
+        "total": 159,
+        "delayed": 35
+    },
+    "6_George Bush Intercontinental\/Houston": {
+        "day_of_week": 6,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 921,
+        "delayed": 153
+    },
+    "2_Kansas City International": {
+        "day_of_week": 2,
+        "airport": "Kansas City International",
+        "total": 461,
+        "delayed": 79
+    },
+    "6_Raleigh-Durham International": {
+        "day_of_week": 6,
+        "airport": "Raleigh-Durham International",
+        "total": 290,
+        "delayed": 61
+    },
+    "1_Sacramento International": {
+        "day_of_week": 1,
+        "airport": "Sacramento International",
+        "total": 371,
+        "delayed": 75
+    },
+    "5_Ted Stevens Anchorage International": {
+        "day_of_week": 5,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 119,
+        "delayed": 18
+    },
+    "3_Hartsfield-Jackson Atlanta International": {
+        "day_of_week": 3,
+        "airport": "Hartsfield-Jackson Atlanta International",
+        "total": 2230,
+        "delayed": 470
+    },
+    "5_Ontario International": {
+        "day_of_week": 5,
+        "airport": "Ontario International",
+        "total": 186,
+        "delayed": 40
+    },
+    "7_Charlotte Douglas International": {
+        "day_of_week": 7,
+        "airport": "Charlotte Douglas International",
+        "total": 1031,
+        "delayed": 202
+    },
+    "3_Los Angeles International": {
+        "day_of_week": 3,
+        "airport": "Los Angeles International",
+        "total": 1778,
+        "delayed": 388
+    },
+    "3_Long Beach Airport": {
+        "day_of_week": 3,
+        "airport": "Long Beach Airport",
+        "total": 122,
+        "delayed": 12
+    },
+    "7_Raleigh-Durham International": {
+        "day_of_week": 7,
+        "airport": "Raleigh-Durham International",
+        "total": 398,
+        "delayed": 77
+    },
+    "4_Newark Liberty International": {
+        "day_of_week": 4,
+        "airport": "Newark Liberty International",
+        "total": 945,
+        "delayed": 387
+    },
+    "7_McCarran International": {
+        "day_of_week": 7,
+        "airport": "McCarran International",
+        "total": 1176,
+        "delayed": 200
+    },
+    "3_Logan International": {
+        "day_of_week": 3,
+        "airport": "Logan International",
+        "total": 1021,
+        "delayed": 237
+    },
+    "6_Washington Dulles International": {
+        "day_of_week": 6,
+        "airport": "Washington Dulles International",
+        "total": 443,
+        "delayed": 80
+    },
+    "5_Louis Armstrong New Orleans International": {
+        "day_of_week": 5,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 354,
+        "delayed": 82
+    },
+    "7_Lambert-St. Louis International": {
+        "day_of_week": 7,
+        "airport": "Lambert-St. Louis International",
+        "total": 450,
+        "delayed": 98
+    },
+    "2_Sacramento International": {
+        "day_of_week": 2,
+        "airport": "Sacramento International",
+        "total": 371,
+        "delayed": 65
+    },
+    "5_Charlotte Douglas International": {
+        "day_of_week": 5,
+        "airport": "Charlotte Douglas International",
+        "total": 1160,
+        "delayed": 246
+    },
+    "4_Cleveland-Hopkins International": {
+        "day_of_week": 4,
+        "airport": "Cleveland-Hopkins International",
+        "total": 390,
+        "delayed": 94
+    },
+    "6_Jacksonville International": {
+        "day_of_week": 6,
+        "airport": "Jacksonville International",
+        "total": 165,
+        "delayed": 32
+    },
+    "5_Long Beach Airport": {
+        "day_of_week": 5,
+        "airport": "Long Beach Airport",
+        "total": 134,
+        "delayed": 16
+    },
+    "6_Eppley Airfield": {
+        "day_of_week": 6,
+        "airport": "Eppley Airfield",
+        "total": 153,
+        "delayed": 33
+    },
+    "4_George Bush Intercontinental\/Houston": {
+        "day_of_week": 4,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1143,
+        "delayed": 295
+    },
+    "7_Kansas City International": {
+        "day_of_week": 7,
+        "airport": "Kansas City International",
+        "total": 439,
+        "delayed": 87
+    },
+    "5_Minneapolis-St Paul International": {
+        "day_of_week": 5,
+        "airport": "Minneapolis-St Paul International",
+        "total": 906,
+        "delayed": 187
+    },
+    "3_Philadelphia International": {
+        "day_of_week": 3,
+        "airport": "Philadelphia International",
+        "total": 724,
+        "delayed": 201
+    },
+    "5_Reno\/Tahoe International": {
+        "day_of_week": 5,
+        "airport": "Reno\/Tahoe International",
+        "total": 153,
+        "delayed": 51
+    },
+    "2_Tampa International": {
+        "day_of_week": 2,
+        "airport": "Tampa International",
+        "total": 511,
+        "delayed": 95
+    },
+    "3_Bradley International": {
+        "day_of_week": 3,
+        "airport": "Bradley International",
+        "total": 216,
+        "delayed": 54
+    },
+    "2_Logan International": {
+        "day_of_week": 2,
+        "airport": "Logan International",
+        "total": 1067,
+        "delayed": 233
+    },
+    "7_Portland International": {
+        "day_of_week": 7,
+        "airport": "Portland International",
+        "total": 400,
+        "delayed": 82
+    },
+    "2_Salt Lake City International": {
+        "day_of_week": 2,
+        "airport": "Salt Lake City International",
+        "total": 716,
+        "delayed": 97
+    },
+    "6_William P Hobby": {
+        "day_of_week": 6,
+        "airport": "William P Hobby",
+        "total": 317,
+        "delayed": 55
+    },
+    "6_Salt Lake City International": {
+        "day_of_week": 6,
+        "airport": "Salt Lake City International",
+        "total": 596,
+        "delayed": 72
+    },
+    "3_Miami International": {
+        "day_of_week": 3,
+        "airport": "Miami International",
+        "total": 584,
+        "delayed": 120
+    },
+    "2_Memphis International": {
+        "day_of_week": 2,
+        "airport": "Memphis International",
+        "total": 316,
+        "delayed": 47
+    },
+    "5_Philadelphia International": {
+        "day_of_week": 5,
+        "airport": "Philadelphia International",
+        "total": 677,
+        "delayed": 206
+    },
+    "6_Tucson International": {
+        "day_of_week": 6,
+        "airport": "Tucson International",
+        "total": 129,
+        "delayed": 19
+    },
+    "1_Philadelphia International": {
+        "day_of_week": 1,
+        "airport": "Philadelphia International",
+        "total": 687,
+        "delayed": 162
+    },
+    "6_Denver International": {
+        "day_of_week": 6,
+        "airport": "Denver International",
+        "total": 1167,
+        "delayed": 189
+    },
+    "4_Phoenix Sky Harbor International": {
+        "day_of_week": 4,
+        "airport": "Phoenix Sky Harbor International",
+        "total": 1411,
+        "delayed": 302
+    },
+    "1_Will Rogers World": {
+        "day_of_week": 1,
+        "airport": "Will Rogers World",
+        "total": 200,
+        "delayed": 55
+    },
+    "1_Bob Hope": {
+        "day_of_week": 1,
+        "airport": "Bob Hope",
+        "total": 225,
+        "delayed": 47
+    },
+    "3_Dallas Love Field": {
+        "day_of_week": 3,
+        "airport": "Dallas Love Field",
+        "total": 314,
+        "delayed": 76
+    },
+    "1_Tampa International": {
+        "day_of_week": 1,
+        "airport": "Tampa International",
+        "total": 545,
+        "delayed": 101
+    },
+    "1_Seattle\/Tacoma International": {
+        "day_of_week": 1,
+        "airport": "Seattle\/Tacoma International",
+        "total": 894,
+        "delayed": 152
+    },
+    "5_Tucson International": {
+        "day_of_week": 5,
+        "airport": "Tucson International",
+        "total": 166,
+        "delayed": 39
+    },
+    "2_Nashville International": {
+        "day_of_week": 2,
+        "airport": "Nashville International",
+        "total": 541,
+        "delayed": 100
+    },
+    "4_Honolulu International": {
+        "day_of_week": 4,
+        "airport": "Honolulu International",
+        "total": 215,
+        "delayed": 30
+    },
+    "1_Washington Dulles International": {
+        "day_of_week": 1,
+        "airport": "Washington Dulles International",
+        "total": 600,
+        "delayed": 145
+    },
+    "7_Norman Y. Mineta San Jose International": {
+        "day_of_week": 7,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 328,
+        "delayed": 76
+    },
+    "6_Detroit Metro Wayne County": {
+        "day_of_week": 6,
+        "airport": "Detroit Metro Wayne County",
+        "total": 721,
+        "delayed": 116
+    },
+    "7_Austin - Bergstrom International": {
+        "day_of_week": 7,
+        "airport": "Austin - Bergstrom International",
+        "total": 405,
+        "delayed": 83
+    },
+    "5_Louisville International-Standiford Field": {
+        "day_of_week": 5,
+        "airport": "Louisville International-Standiford Field",
+        "total": 174,
+        "delayed": 53
+    },
+    "2_Miami International": {
+        "day_of_week": 2,
+        "airport": "Miami International",
+        "total": 558,
+        "delayed": 93
+    },
+    "6_Chicago Midway International": {
+        "day_of_week": 6,
+        "airport": "Chicago Midway International",
+        "total": 545,
+        "delayed": 84
+    },
+    "7_Will Rogers World": {
+        "day_of_week": 7,
+        "airport": "Will Rogers World",
+        "total": 213,
+        "delayed": 52
+    },
+    "6_Dallas\/Fort Worth International": {
+        "day_of_week": 6,
+        "airport": "Dallas\/Fort Worth International",
+        "total": 1129,
+        "delayed": 183
+    },
+    "4_Palm Beach International": {
+        "day_of_week": 4,
+        "airport": "Palm Beach International",
+        "total": 146,
+        "delayed": 37
+    },
+    "6_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 6,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 167,
+        "delayed": 38
+    },
+    "1_Honolulu International": {
+        "day_of_week": 1,
+        "airport": "Honolulu International",
+        "total": 275,
+        "delayed": 49
+    },
+    "4_Fort Lauderdale-Hollywood International": {
+        "day_of_week": 4,
+        "airport": "Fort Lauderdale-Hollywood International",
+        "total": 477,
+        "delayed": 116
+    },
+    "3_Port Columbus International": {
+        "day_of_week": 3,
+        "airport": "Port Columbus International",
+        "total": 282,
+        "delayed": 75
+    },
+    "1_General Mitchell International": {
+        "day_of_week": 1,
+        "airport": "General Mitchell International",
+        "total": 313,
+        "delayed": 81
+    },
+    "5_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 5,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 368,
+        "delayed": 71
+    },
+    "2_Philadelphia International": {
+        "day_of_week": 2,
+        "airport": "Philadelphia International",
+        "total": 662,
+        "delayed": 149
+    },
+    "2_Louis Armstrong New Orleans International": {
+        "day_of_week": 2,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 394,
+        "delayed": 74
+    },
+    "1_San Antonio International": {
+        "day_of_week": 1,
+        "airport": "San Antonio International",
+        "total": 349,
+        "delayed": 73
+    },
+    "4_Logan International": {
+        "day_of_week": 4,
+        "airport": "Logan International",
+        "total": 1042,
+        "delayed": 303
+    },
+    "6_Dallas Love Field": {
+        "day_of_week": 6,
+        "airport": "Dallas Love Field",
+        "total": 187,
+        "delayed": 37
+    },
+    "1_Portland International": {
+        "day_of_week": 1,
+        "airport": "Portland International",
+        "total": 424,
+        "delayed": 84
+    },
+    "3_Ronald Reagan Washington National": {
+        "day_of_week": 3,
+        "airport": "Ronald Reagan Washington National",
+        "total": 628,
+        "delayed": 150
+    },
+    "7_Newark Liberty International": {
+        "day_of_week": 7,
+        "airport": "Newark Liberty International",
+        "total": 868,
+        "delayed": 217
+    },
+    "3_George Bush Intercontinental\/Houston": {
+        "day_of_week": 3,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1085,
+        "delayed": 230
+    },
+    "1_Lambert-St. Louis International": {
+        "day_of_week": 1,
+        "airport": "Lambert-St. Louis International",
+        "total": 496,
+        "delayed": 89
+    },
+    "2_Norman Y. Mineta San Jose International": {
+        "day_of_week": 2,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 375,
+        "delayed": 58
+    },
+    "4_Washington Dulles International": {
+        "day_of_week": 4,
+        "airport": "Washington Dulles International",
+        "total": 532,
+        "delayed": 145
+    },
+    "1_Metropolitan Oakland International": {
+        "day_of_week": 1,
+        "airport": "Metropolitan Oakland International",
+        "total": 405,
+        "delayed": 82
+    },
+    "7_Palm Beach International": {
+        "day_of_week": 7,
+        "airport": "Palm Beach International",
+        "total": 157,
+        "delayed": 37
+    },
+    "7_Albuquerque International Sunport": {
+        "day_of_week": 7,
+        "airport": "Albuquerque International Sunport",
+        "total": 251,
+        "delayed": 44
+    },
+    "1_George Bush Intercontinental\/Houston": {
+        "day_of_week": 1,
+        "airport": "George Bush Intercontinental\/Houston",
+        "total": 1149,
+        "delayed": 200
+    },
+    "5_San Francisco International": {
+        "day_of_week": 5,
+        "airport": "San Francisco International",
+        "total": 1230,
+        "delayed": 396
+    },
+    "5_Orlando International": {
+        "day_of_week": 5,
+        "airport": "Orlando International",
+        "total": 855,
+        "delayed": 181
+    },
+    "2_Washington Dulles International": {
+        "day_of_week": 2,
+        "airport": "Washington Dulles International",
+        "total": 560,
+        "delayed": 120
+    },
+    "5_Pittsburgh International": {
+        "day_of_week": 5,
+        "airport": "Pittsburgh International",
+        "total": 294,
+        "delayed": 72
+    },
+    "5_John Wayne Airport-Orange County": {
+        "day_of_week": 5,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 321,
+        "delayed": 66
+    },
+    "7_Sacramento International": {
+        "day_of_week": 7,
+        "airport": "Sacramento International",
+        "total": 333,
+        "delayed": 70
+    },
+    "6_Miami International": {
+        "day_of_week": 6,
+        "airport": "Miami International",
+        "total": 615,
+        "delayed": 103
+    },
+    "6_Theodore Francis Green State": {
+        "day_of_week": 6,
+        "airport": "Theodore Francis Green State",
+        "total": 119,
+        "delayed": 21
+    },
+    "3_Indianapolis International": {
+        "day_of_week": 3,
+        "airport": "Indianapolis International",
+        "total": 260,
+        "delayed": 46
+    },
+    "3_Luis Munoz Marin International": {
+        "day_of_week": 3,
+        "airport": "Luis Munoz Marin International",
+        "total": 203,
+        "delayed": 48
+    },
+    "4_Nashville International": {
+        "day_of_week": 4,
+        "airport": "Nashville International",
+        "total": 513,
+        "delayed": 135
+    },
+    "2_William P Hobby": {
+        "day_of_week": 2,
+        "airport": "William P Hobby",
+        "total": 491,
+        "delayed": 102
+    },
+    "5_Denver International": {
+        "day_of_week": 5,
+        "airport": "Denver International",
+        "total": 1486,
+        "delayed": 344
+    },
+    "5_Indianapolis International": {
+        "day_of_week": 5,
+        "airport": "Indianapolis International",
+        "total": 268,
+        "delayed": 59
+    },
+    "3_Metropolitan Oakland International": {
+        "day_of_week": 3,
+        "airport": "Metropolitan Oakland International",
+        "total": 370,
+        "delayed": 73
+    },
+    "2_Charlotte Douglas International": {
+        "day_of_week": 2,
+        "airport": "Charlotte Douglas International",
+        "total": 1140,
+        "delayed": 189
+    },
+    "3_Nashville International": {
+        "day_of_week": 3,
+        "airport": "Nashville International",
+        "total": 523,
+        "delayed": 103
+    },
+    "3_Norfolk International": {
+        "day_of_week": 3,
+        "airport": "Norfolk International",
+        "total": 153,
+        "delayed": 36
+    },
+    "2_Denver International": {
+        "day_of_week": 2,
+        "airport": "Denver International",
+        "total": 1392,
+        "delayed": 290
+    },
+    "5_Newark Liberty International": {
+        "day_of_week": 5,
+        "airport": "Newark Liberty International",
+        "total": 960,
+        "delayed": 325
+    },
+    "2_Honolulu International": {
+        "day_of_week": 2,
+        "airport": "Honolulu International",
+        "total": 255,
+        "delayed": 28
+    },
+    "3_Louis Armstrong New Orleans International": {
+        "day_of_week": 3,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 382,
+        "delayed": 97
+    },
+    "7_San Antonio International": {
+        "day_of_week": 7,
+        "airport": "San Antonio International",
+        "total": 331,
+        "delayed": 56
+    },
+    "4_Los Angeles International": {
+        "day_of_week": 4,
+        "airport": "Los Angeles International",
+        "total": 1723,
+        "delayed": 417
+    },
+    "6_Cleveland-Hopkins International": {
+        "day_of_week": 6,
+        "airport": "Cleveland-Hopkins International",
+        "total": 263,
+        "delayed": 42
+    },
+    "3_Sacramento International": {
+        "day_of_week": 3,
+        "airport": "Sacramento International",
+        "total": 385,
+        "delayed": 79
+    },
+    "6_Palm Beach International": {
+        "day_of_week": 6,
+        "airport": "Palm Beach International",
+        "total": 119,
+        "delayed": 22
+    },
+    "3_William P Hobby": {
+        "day_of_week": 3,
+        "airport": "William P Hobby",
+        "total": 422,
+        "delayed": 89
+    },
+    "5_John F. Kennedy International": {
+        "day_of_week": 5,
+        "airport": "John F. Kennedy International",
+        "total": 794,
+        "delayed": 223
+    },
+    "4_Norfolk International": {
+        "day_of_week": 4,
+        "airport": "Norfolk International",
+        "total": 145,
+        "delayed": 50
+    },
+    "5_Ronald Reagan Washington National": {
+        "day_of_week": 5,
+        "airport": "Ronald Reagan Washington National",
+        "total": 645,
+        "delayed": 177
+    },
+    "6_Honolulu International": {
+        "day_of_week": 6,
+        "airport": "Honolulu International",
+        "total": 248,
+        "delayed": 31
+    },
+    "3_John F. Kennedy International": {
+        "day_of_week": 3,
+        "airport": "John F. Kennedy International",
+        "total": 824,
+        "delayed": 246
+    },
+    "2_Kahului Airport": {
+        "day_of_week": 2,
+        "airport": "Kahului Airport",
+        "total": 161,
+        "delayed": 24
+    },
+    "6_Luis Munoz Marin International": {
+        "day_of_week": 6,
+        "airport": "Luis Munoz Marin International",
+        "total": 227,
+        "delayed": 44
+    },
+    "3_Albuquerque International Sunport": {
+        "day_of_week": 3,
+        "airport": "Albuquerque International Sunport",
+        "total": 264,
+        "delayed": 66
+    },
+    "4_Salt Lake City International": {
+        "day_of_week": 4,
+        "airport": "Salt Lake City International",
+        "total": 735,
+        "delayed": 127
+    },
+    "2_San Antonio International": {
+        "day_of_week": 2,
+        "airport": "San Antonio International",
+        "total": 347,
+        "delayed": 63
+    },
+    "6_Long Beach Airport": {
+        "day_of_week": 6,
+        "airport": "Long Beach Airport",
+        "total": 108,
+        "delayed": 10
+    },
+    "3_Palm Beach International": {
+        "day_of_week": 3,
+        "airport": "Palm Beach International",
+        "total": 174,
+        "delayed": 39
+    },
+    "2_Ronald Reagan Washington National": {
+        "day_of_week": 2,
+        "airport": "Ronald Reagan Washington National",
+        "total": 668,
+        "delayed": 123
+    },
+    "5_Dallas Love Field": {
+        "day_of_week": 5,
+        "airport": "Dallas Love Field",
+        "total": 279,
+        "delayed": 65
+    },
+    "3_Lambert-St. Louis International": {
+        "day_of_week": 3,
+        "airport": "Lambert-St. Louis International",
+        "total": 475,
+        "delayed": 89
+    },
+    "4_Ontario International": {
+        "day_of_week": 4,
+        "airport": "Ontario International",
+        "total": 187,
+        "delayed": 57
+    },
+    "3_Raleigh-Durham International": {
+        "day_of_week": 3,
+        "airport": "Raleigh-Durham International",
+        "total": 428,
+        "delayed": 83
+    },
+    "3_Jacksonville International": {
+        "day_of_week": 3,
+        "airport": "Jacksonville International",
+        "total": 229,
+        "delayed": 50
+    },
+    "5_Honolulu International": {
+        "day_of_week": 5,
+        "airport": "Honolulu International",
+        "total": 251,
+        "delayed": 36
+    },
+    "3_Austin - Bergstrom International": {
+        "day_of_week": 3,
+        "airport": "Austin - Bergstrom International",
+        "total": 421,
+        "delayed": 105
+    },
+    "7_Ronald Reagan Washington National": {
+        "day_of_week": 7,
+        "airport": "Ronald Reagan Washington National",
+        "total": 590,
+        "delayed": 112
+    },
+    "7_Philadelphia International": {
+        "day_of_week": 7,
+        "airport": "Philadelphia International",
+        "total": 584,
+        "delayed": 120
+    },
+    "2_Dallas Love Field": {
+        "day_of_week": 2,
+        "airport": "Dallas Love Field",
+        "total": 305,
+        "delayed": 69
+    },
+    "2_Lambert-St. Louis International": {
+        "day_of_week": 2,
+        "airport": "Lambert-St. Louis International",
+        "total": 476,
+        "delayed": 90
+    },
+    "1_Eppley Airfield": {
+        "day_of_week": 1,
+        "airport": "Eppley Airfield",
+        "total": 185,
+        "delayed": 50
+    },
+    "3_Eppley Airfield": {
+        "day_of_week": 3,
+        "airport": "Eppley Airfield",
+        "total": 200,
+        "delayed": 54
+    },
+    "7_Tucson International": {
+        "day_of_week": 7,
+        "airport": "Tucson International",
+        "total": 148,
+        "delayed": 32
+    },
+    "3_San Antonio International": {
+        "day_of_week": 3,
+        "airport": "San Antonio International",
+        "total": 363,
+        "delayed": 90
+    },
+    "6_Metropolitan Oakland International": {
+        "day_of_week": 6,
+        "airport": "Metropolitan Oakland International",
+        "total": 273,
+        "delayed": 41
+    },
+    "5_Austin - Bergstrom International": {
+        "day_of_week": 5,
+        "airport": "Austin - Bergstrom International",
+        "total": 415,
+        "delayed": 115
+    },
+    "7_Norfolk International": {
+        "day_of_week": 7,
+        "airport": "Norfolk International",
+        "total": 164,
+        "delayed": 37
+    },
+    "1_Kahului Airport": {
+        "day_of_week": 1,
+        "airport": "Kahului Airport",
+        "total": 177,
+        "delayed": 23
+    },
+    "4_William P Hobby": {
+        "day_of_week": 4,
+        "airport": "William P Hobby",
+        "total": 441,
+        "delayed": 144
+    },
+    "7_Washington Dulles International": {
+        "day_of_week": 7,
+        "airport": "Washington Dulles International",
+        "total": 597,
+        "delayed": 115
+    },
+    "3_Pittsburgh International": {
+        "day_of_week": 3,
+        "airport": "Pittsburgh International",
+        "total": 301,
+        "delayed": 65
+    },
+    "1_Bradley International": {
+        "day_of_week": 1,
+        "airport": "Bradley International",
+        "total": 200,
+        "delayed": 60
+    },
+    "3_Ted Stevens Anchorage International": {
+        "day_of_week": 3,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 123,
+        "delayed": 21
+    },
+    "7_Dallas Love Field": {
+        "day_of_week": 7,
+        "airport": "Dallas Love Field",
+        "total": 229,
+        "delayed": 50
+    },
+    "7_Bradley International": {
+        "day_of_week": 7,
+        "airport": "Bradley International",
+        "total": 176,
+        "delayed": 42
+    },
+    "6_Sacramento International": {
+        "day_of_week": 6,
+        "airport": "Sacramento International",
+        "total": 292,
+        "delayed": 36
+    },
+    "3_Kahului Airport": {
+        "day_of_week": 3,
+        "airport": "Kahului Airport",
+        "total": 161,
+        "delayed": 18
+    },
+    "7_Orlando International": {
+        "day_of_week": 7,
+        "airport": "Orlando International",
+        "total": 811,
+        "delayed": 172
+    },
+    "1_Norfolk International": {
+        "day_of_week": 1,
+        "airport": "Norfolk International",
+        "total": 163,
+        "delayed": 34
+    },
+    "2_Austin - Bergstrom International": {
+        "day_of_week": 2,
+        "airport": "Austin - Bergstrom International",
+        "total": 421,
+        "delayed": 82
+    },
+    "7_Pittsburgh International": {
+        "day_of_week": 7,
+        "airport": "Pittsburgh International",
+        "total": 281,
+        "delayed": 50
+    },
+    "3_San Diego International": {
+        "day_of_week": 3,
+        "airport": "San Diego International",
+        "total": 685,
+        "delayed": 135
+    },
+    "5_Norfolk International": {
+        "day_of_week": 5,
+        "airport": "Norfolk International",
+        "total": 149,
+        "delayed": 36
+    },
+    "4_Luis Munoz Marin International": {
+        "day_of_week": 4,
+        "airport": "Luis Munoz Marin International",
+        "total": 189,
+        "delayed": 50
+    },
+    "7_Port Columbus International": {
+        "day_of_week": 7,
+        "airport": "Port Columbus International",
+        "total": 196,
+        "delayed": 40
+    },
+    "5_Buffalo Niagara International": {
+        "day_of_week": 5,
+        "airport": "Buffalo Niagara International",
+        "total": 216,
+        "delayed": 67
+    },
+    "1_Richmond International": {
+        "day_of_week": 1,
+        "airport": "Richmond International",
+        "total": 179,
+        "delayed": 42
+    },
+    "6_Portland International": {
+        "day_of_week": 6,
+        "airport": "Portland International",
+        "total": 347,
+        "delayed": 44
+    },
+    "3_Honolulu International": {
+        "day_of_week": 3,
+        "airport": "Honolulu International",
+        "total": 262,
+        "delayed": 41
+    },
+    "4_Kahului Airport": {
+        "day_of_week": 4,
+        "airport": "Kahului Airport",
+        "total": 189,
+        "delayed": 25
+    },
+    "7_Eppley Airfield": {
+        "day_of_week": 7,
+        "airport": "Eppley Airfield",
+        "total": 198,
+        "delayed": 45
+    },
+    "5_Memphis International": {
+        "day_of_week": 5,
+        "airport": "Memphis International",
+        "total": 300,
+        "delayed": 77
+    },
+    "7_Cincinnati\/Northern Kentucky International": {
+        "day_of_week": 7,
+        "airport": "Cincinnati\/Northern Kentucky International",
+        "total": 339,
+        "delayed": 56
+    },
+    "3_Southwest Florida International": {
+        "day_of_week": 3,
+        "airport": "Southwest Florida International",
+        "total": 183,
+        "delayed": 37
+    },
+    "4_Memphis International": {
+        "day_of_week": 4,
+        "airport": "Memphis International",
+        "total": 273,
+        "delayed": 60
+    },
+    "6_Lambert-St. Louis International": {
+        "day_of_week": 6,
+        "airport": "Lambert-St. Louis International",
+        "total": 383,
+        "delayed": 66
+    },
+    "6_Kahului Airport": {
+        "day_of_week": 6,
+        "airport": "Kahului Airport",
+        "total": 179,
+        "delayed": 22
+    },
+    "7_Long Beach Airport": {
+        "day_of_week": 7,
+        "airport": "Long Beach Airport",
+        "total": 127,
+        "delayed": 22
+    },
+    "1_Ronald Reagan Washington National": {
+        "day_of_week": 1,
+        "airport": "Ronald Reagan Washington National",
+        "total": 680,
+        "delayed": 147
+    },
+    "4_Sacramento International": {
+        "day_of_week": 4,
+        "airport": "Sacramento International",
+        "total": 395,
+        "delayed": 106
+    },
+    "2_Buffalo Niagara International": {
+        "day_of_week": 2,
+        "airport": "Buffalo Niagara International",
+        "total": 231,
+        "delayed": 44
+    },
+    "5_Eppley Airfield": {
+        "day_of_week": 5,
+        "airport": "Eppley Airfield",
+        "total": 194,
+        "delayed": 45
+    },
+    "6_Port Columbus International": {
+        "day_of_week": 6,
+        "airport": "Port Columbus International",
+        "total": 203,
+        "delayed": 39
+    },
+    "4_Dallas Love Field": {
+        "day_of_week": 4,
+        "airport": "Dallas Love Field",
+        "total": 322,
+        "delayed": 96
+    },
+    "6_Buffalo Niagara International": {
+        "day_of_week": 6,
+        "airport": "Buffalo Niagara International",
+        "total": 194,
+        "delayed": 41
+    },
+    "7_Ontario International": {
+        "day_of_week": 7,
+        "airport": "Ontario International",
+        "total": 172,
+        "delayed": 39
+    },
+    "6_Logan International": {
+        "day_of_week": 6,
+        "airport": "Logan International",
+        "total": 658,
+        "delayed": 110
+    },
+    "5_Palm Beach International": {
+        "day_of_week": 5,
+        "airport": "Palm Beach International",
+        "total": 132,
+        "delayed": 46
+    },
+    "2_Theodore Francis Green State": {
+        "day_of_week": 2,
+        "airport": "Theodore Francis Green State",
+        "total": 169,
+        "delayed": 40
+    },
+    "1_Southwest Florida International": {
+        "day_of_week": 1,
+        "airport": "Southwest Florida International",
+        "total": 173,
+        "delayed": 33
+    },
+    "1_Buffalo Niagara International": {
+        "day_of_week": 1,
+        "airport": "Buffalo Niagara International",
+        "total": 214,
+        "delayed": 62
+    },
+    "1_Palm Beach International": {
+        "day_of_week": 1,
+        "airport": "Palm Beach International",
+        "total": 144,
+        "delayed": 32
+    },
+    "4_Richmond International": {
+        "day_of_week": 4,
+        "airport": "Richmond International",
+        "total": 189,
+        "delayed": 59
+    },
+    "6_Southwest Florida International": {
+        "day_of_week": 6,
+        "airport": "Southwest Florida International",
+        "total": 175,
+        "delayed": 26
+    },
+    "5_Luis Munoz Marin International": {
+        "day_of_week": 5,
+        "airport": "Luis Munoz Marin International",
+        "total": 199,
+        "delayed": 54
+    },
+    "4_Louisville International-Standiford Field": {
+        "day_of_week": 4,
+        "airport": "Louisville International-Standiford Field",
+        "total": 138,
+        "delayed": 34
+    },
+    "1_Tucson International": {
+        "day_of_week": 1,
+        "airport": "Tucson International",
+        "total": 171,
+        "delayed": 35
+    },
+    "2_Norfolk International": {
+        "day_of_week": 2,
+        "airport": "Norfolk International",
+        "total": 151,
+        "delayed": 30
+    },
+    "6_Will Rogers World": {
+        "day_of_week": 6,
+        "airport": "Will Rogers World",
+        "total": 164,
+        "delayed": 26
+    },
+    "1_Memphis International": {
+        "day_of_week": 1,
+        "airport": "Memphis International",
+        "total": 273,
+        "delayed": 42
+    },
+    "3_Memphis International": {
+        "day_of_week": 3,
+        "airport": "Memphis International",
+        "total": 257,
+        "delayed": 48
+    },
+    "5_Cleveland-Hopkins International": {
+        "day_of_week": 5,
+        "airport": "Cleveland-Hopkins International",
+        "total": 363,
+        "delayed": 93
+    },
+    "4_Reno\/Tahoe International": {
+        "day_of_week": 4,
+        "airport": "Reno\/Tahoe International",
+        "total": 156,
+        "delayed": 31
+    },
+    "2_Richmond International": {
+        "day_of_week": 2,
+        "airport": "Richmond International",
+        "total": 180,
+        "delayed": 36
+    },
+    "7_Salt Lake City International": {
+        "day_of_week": 7,
+        "airport": "Salt Lake City International",
+        "total": 675,
+        "delayed": 110
+    },
+    "4_Theodore Francis Green State": {
+        "day_of_week": 4,
+        "airport": "Theodore Francis Green State",
+        "total": 155,
+        "delayed": 49
+    },
+    "1_Port Columbus International": {
+        "day_of_week": 1,
+        "airport": "Port Columbus International",
+        "total": 240,
+        "delayed": 59
+    },
+    "2_Bradley International": {
+        "day_of_week": 2,
+        "airport": "Bradley International",
+        "total": 203,
+        "delayed": 53
+    },
+    "2_Jacksonville International": {
+        "day_of_week": 2,
+        "airport": "Jacksonville International",
+        "total": 210,
+        "delayed": 39
+    },
+    "1_Ontario International": {
+        "day_of_week": 1,
+        "airport": "Ontario International",
+        "total": 198,
+        "delayed": 44
+    },
+    "5_Bob Hope": {
+        "day_of_week": 5,
+        "airport": "Bob Hope",
+        "total": 236,
+        "delayed": 40
+    },
+    "1_Louis Armstrong New Orleans International": {
+        "day_of_week": 1,
+        "airport": "Louis Armstrong New Orleans International",
+        "total": 363,
+        "delayed": 61
+    },
+    "5_Detroit Metro Wayne County": {
+        "day_of_week": 5,
+        "airport": "Detroit Metro Wayne County",
+        "total": 926,
+        "delayed": 172
+    },
+    "6_John Wayne Airport-Orange County": {
+        "day_of_week": 6,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 212,
+        "delayed": 24
+    },
+    "7_Southwest Florida International": {
+        "day_of_week": 7,
+        "airport": "Southwest Florida International",
+        "total": 158,
+        "delayed": 22
+    },
+    "1_Louisville International-Standiford Field": {
+        "day_of_week": 1,
+        "airport": "Louisville International-Standiford Field",
+        "total": 170,
+        "delayed": 31
+    },
+    "5_Bradley International": {
+        "day_of_week": 5,
+        "airport": "Bradley International",
+        "total": 203,
+        "delayed": 53
+    },
+    "2_Palm Beach International": {
+        "day_of_week": 2,
+        "airport": "Palm Beach International",
+        "total": 151,
+        "delayed": 21
+    },
+    "2_Tucson International": {
+        "day_of_week": 2,
+        "airport": "Tucson International",
+        "total": 137,
+        "delayed": 17
+    },
+    "5_Norman Y. Mineta San Jose International": {
+        "day_of_week": 5,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 355,
+        "delayed": 66
+    },
+    "2_General Mitchell International": {
+        "day_of_week": 2,
+        "airport": "General Mitchell International",
+        "total": 309,
+        "delayed": 74
+    },
+    "5_Richmond International": {
+        "day_of_week": 5,
+        "airport": "Richmond International",
+        "total": 162,
+        "delayed": 52
+    },
+    "2_Long Beach Airport": {
+        "day_of_week": 2,
+        "airport": "Long Beach Airport",
+        "total": 119,
+        "delayed": 14
+    },
+    "1_Pittsburgh International": {
+        "day_of_week": 1,
+        "airport": "Pittsburgh International",
+        "total": 317,
+        "delayed": 74
+    },
+    "7_Luis Munoz Marin International": {
+        "day_of_week": 7,
+        "airport": "Luis Munoz Marin International",
+        "total": 211,
+        "delayed": 50
+    },
+    "6_Pittsburgh International": {
+        "day_of_week": 6,
+        "airport": "Pittsburgh International",
+        "total": 201,
+        "delayed": 32
+    },
+    "2_Eppley Airfield": {
+        "day_of_week": 2,
+        "airport": "Eppley Airfield",
+        "total": 210,
+        "delayed": 44
+    },
+    "7_John Wayne Airport-Orange County": {
+        "day_of_week": 7,
+        "airport": "John Wayne Airport-Orange County",
+        "total": 314,
+        "delayed": 57
+    },
+    "4_Ted Stevens Anchorage International": {
+        "day_of_week": 4,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 94,
+        "delayed": 14
+    },
+    "5_Kahului Airport": {
+        "day_of_week": 5,
+        "airport": "Kahului Airport",
+        "total": 180,
+        "delayed": 27
+    },
+    "7_Ted Stevens Anchorage International": {
+        "day_of_week": 7,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 105,
+        "delayed": 11
+    },
+    "6_Richmond International": {
+        "day_of_week": 6,
+        "airport": "Richmond International",
+        "total": 118,
+        "delayed": 29
+    },
+    "2_Luis Munoz Marin International": {
+        "day_of_week": 2,
+        "airport": "Luis Munoz Marin International",
+        "total": 191,
+        "delayed": 38
+    },
+    "6_Louisville International-Standiford Field": {
+        "day_of_week": 6,
+        "airport": "Louisville International-Standiford Field",
+        "total": 113,
+        "delayed": 26
+    },
+    "6_Norman Y. Mineta San Jose International": {
+        "day_of_week": 6,
+        "airport": "Norman Y. Mineta San Jose International",
+        "total": 236,
+        "delayed": 36
+    },
+    "5_Theodore Francis Green State": {
+        "day_of_week": 5,
+        "airport": "Theodore Francis Green State",
+        "total": 132,
+        "delayed": 38
+    },
+    "2_Southwest Florida International": {
+        "day_of_week": 2,
+        "airport": "Southwest Florida International",
+        "total": 195,
+        "delayed": 33
+    },
+    "2_Ted Stevens Anchorage International": {
+        "day_of_week": 2,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 103,
+        "delayed": 17
+    },
+    "4_Port Columbus International": {
+        "day_of_week": 4,
+        "airport": "Port Columbus International",
+        "total": 249,
+        "delayed": 65
+    },
+    "2_Louisville International-Standiford Field": {
+        "day_of_week": 2,
+        "airport": "Louisville International-Standiford Field",
+        "total": 161,
+        "delayed": 36
+    },
+    "6_Ted Stevens Anchorage International": {
+        "day_of_week": 6,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 91,
+        "delayed": 13
+    },
+    "4_Indianapolis International": {
+        "day_of_week": 4,
+        "airport": "Indianapolis International",
+        "total": 263,
+        "delayed": 68
+    },
+    "1_Reno\/Tahoe International": {
+        "day_of_week": 1,
+        "airport": "Reno\/Tahoe International",
+        "total": 141,
+        "delayed": 34
+    },
+    "7_Jacksonville International": {
+        "day_of_week": 7,
+        "airport": "Jacksonville International",
+        "total": 192,
+        "delayed": 36
+    },
+    "1_Ted Stevens Anchorage International": {
+        "day_of_week": 1,
+        "airport": "Ted Stevens Anchorage International",
+        "total": 111,
+        "delayed": 14
+    },
+    "4_Long Beach Airport": {
+        "day_of_week": 4,
+        "airport": "Long Beach Airport",
+        "total": 108,
+        "delayed": 12
+    },
+    "1_Theodore Francis Green State": {
+        "day_of_week": 1,
+        "airport": "Theodore Francis Green State",
+        "total": 143,
+        "delayed": 39
+    },
+    "6_Reno\/Tahoe International": {
+        "day_of_week": 6,
+        "airport": "Reno\/Tahoe International",
+        "total": 144,
+        "delayed": 24
+    },
+    "2_Albuquerque International Sunport": {
+        "day_of_week": 2,
+        "airport": "Albuquerque International Sunport",
+        "total": 226,
+        "delayed": 42
+    },
+    "3_Theodore Francis Green State": {
+        "day_of_week": 3,
+        "airport": "Theodore Francis Green State",
+        "total": 157,
+        "delayed": 45
+    },
+    "6_Norfolk International": {
+        "day_of_week": 6,
+        "airport": "Norfolk International",
+        "total": 113,
+        "delayed": 25
+    },
+    "3_General Mitchell International": {
+        "day_of_week": 3,
+        "airport": "General Mitchell International",
+        "total": 325,
+        "delayed": 79
+    },
+    "3_Tucson International": {
+        "day_of_week": 3,
+        "airport": "Tucson International",
+        "total": 163,
+        "delayed": 29
+    }
+}
